@@ -20,7 +20,6 @@
             <h2><?= e($item->name) ?></h2>
             <dl>
                 <dt>Назва категорії</dt><dd><?= e($item->name) ?></dd>
-                <dt>Клас об’єкта</dt><dd><?= e(get_class($item)) ?></dd>
             </dl>
         </article>
     <?php else: ?>

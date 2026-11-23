@@ -21,7 +21,6 @@
             <dl>
                 <dt>Опис</dt><dd><?= e($item->description) ?></dd>
                 <dt>Ціна, грн</dt><dd><?= e($item->price) ?></dd>
-                <dt>Клас об’єкта</dt><dd><?= e(get_class($item)) ?></dd>
             </dl>
         </article>
     <?php else: ?>

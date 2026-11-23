@@ -56,7 +56,6 @@ switch ($model) {
         }
         break;
 
-    // Зв’язки: категорія → оголошення та оголошення → категорія
     case 'relations':
         $categories = Category::all($pdo);
         $ads = Ad::all($pdo);
